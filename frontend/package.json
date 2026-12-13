@@ -1,0 +1,26 @@
+{
+  "name": "veridianrx-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VeridianRx Pharmacy Management System — React + Vite JSX MERN Frontend",
+  "scripts": {
+    "dev": "vite --port=5173 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --port=4173 --host=0.0.0.0"
+  },
+  "dependencies": {
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "autoprefixer": "^10.4.21",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.0"
+  }
+}
